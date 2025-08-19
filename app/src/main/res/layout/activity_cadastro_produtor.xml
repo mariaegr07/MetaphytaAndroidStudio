@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CadastroProdutor">
+
+    <ImageButton
+        android:id="@+id/voltar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:srcCompat="@drawable/seta"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@color/white"/>
+
+    <ImageView
+        android:id="@+id/logoCompleta"
+        android:layout_width="183dp"
+        android:layout_height="73dp"
+        app:srcCompat="@drawable/logocompleta"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/criarSenhaText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cadastro de Produtor"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@+id/logoCompleta"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/nomeProdutor"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="32dp"
+        android:background="@drawable/style_campos_cadastro"
+        android:drawablePadding="8dp"
+        android:ems="10"
+        android:hint="Nome"
+        android:inputType="text"
+        android:paddingHorizontal="12dp"
+        android:textColorHint="#000000"
+        android:textSize="15dp"
+        app:layout_constraintTop_toBottomOf="@+id/criarSenhaText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"/>
+
+    <EditText
+        android:id="@+id/sobrenomeProdutor"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="32dp"
+        android:background="@drawable/style_campos_cadastro"
+        android:drawablePadding="8dp"
+        android:ems="10"
+        android:hint="Sobrenome"
+        android:inputType="text"
+        android:paddingHorizontal="12dp"
+        android:textColorHint="#000000"
+        android:textSize="15dp"
+        app:layout_constraintTop_toBottomOf="@+id/nomeProdutor"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/dataNascimento"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="32dp"
+        android:background="@drawable/style_campos_cadastro"
+        android:drawablePadding="8dp"
+        android:ems="10"
+        android:gravity="center_vertical"
+        android:hint="Data de nascimento"
+        android:inputType="date"
+        android:paddingHorizontal="12dp"
+        android:textColorHint="#000000"
+        android:textSize="15dp"
+        app:layout_constraintTop_toBottomOf="@+id/sobrenomeProdutor"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/Cpf"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="32dp"
+        android:background="@drawable/style_campos_cadastro"
+        android:drawablePadding="8dp"
+        android:ems="10"
+        android:hint="CPF"
+        android:inputType="number"
+        android:paddingHorizontal="12dp"
+        android:textColorHint="#000000"
+        android:textSize="15dp"
+        app:layout_constraintTop_toBottomOf="@+id/dataNascimento"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/telefone"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="32dp"
+        android:background="@drawable/style_campos_cadastro"
+        android:drawablePadding="8dp"
+        android:ems="10"
+        android:hint="Telefone"
+        android:inputType="phone"
+        android:paddingHorizontal="12dp"
+        android:textColorHint="#000000"
+        android:textSize="15dp"
+        app:layout_constraintTop_toBottomOf="@+id/Cpf"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/enderecoEmail"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="32dp"
+        android:background="@drawable/style_campos_cadastro"
+        android:drawablePadding="8dp"
+        android:ems="10"
+        android:hint="E-mail"
+        android:inputType="textEmailAddress"
+        android:paddingHorizontal="12dp"
+        android:textColorHint="#000000"
+        android:textSize="15dp"
+        app:layout_constraintTop_toBottomOf="@+id/telefone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/buttonAvancar"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:background="@drawable/button_green"
+        android:text="Avançar"
+        android:textSize="18dp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@+id/enderecoEmail"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

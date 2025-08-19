@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".NovaAnalise">
+
+    <ImageButton
+        android:id="@+id/imageButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:background="@color/white"
+        android:padding="10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/seta" />
+
+    <TextView
+        android:id="@+id/textNovaAnalise"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nova Análise"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="34dp" />
+
+    <EditText
+        android:id="@+id/textDataAnalise"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Data da análise"
+        android:inputType="date"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textNovaAnalise" />
+
+    <EditText
+        android:id="@+id/textValidadeAnalise"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Validade da análise"
+        android:inputType="date"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toTopOf="@+id/textDataAnalise"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="16dp"/>
+
+    <EditText
+        android:id="@+id/argila"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Argila"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toBottomOf="@+id/textDataAnalise"
+        app:layout_constraintStart_toStartOf="@+id/textDataAnalise"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/ferro"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Ferro"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toTopOf="@+id/argila"
+        app:layout_constraintStart_toStartOf="@+id/textValidadeAnalise"/>
+
+    <EditText
+        android:id="@+id/SMP"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="SMP"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toBottomOf="@+id/argila"
+        app:layout_constraintStart_toStartOf="@+id/argila"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/manganes"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Manganês"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toTopOf="@+id/SMP"
+        app:layout_constraintStart_toStartOf="@+id/ferro"/>
+
+    <EditText
+        android:id="@+id/acidez"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Acidez"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toBottomOf="@+id/SMP"
+        app:layout_constraintStart_toStartOf="@+id/SMP"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/cobre"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Cobre"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toTopOf="@+id/acidez"
+        app:layout_constraintStart_toStartOf="@+id/manganes"/>
+
+    <EditText
+        android:id="@+id/materiaOrganica"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Matéria orgânica"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toBottomOf="@+id/acidez"
+        app:layout_constraintStart_toStartOf="@+id/acidez"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/zinco"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Zinco"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toTopOf="@+id/materiaOrganica"
+        app:layout_constraintStart_toStartOf="@+id/cobre"/>
+
+    <EditText
+        android:id="@+id/nitrogenio"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Nitrôgenio"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toBottomOf="@+id/materiaOrganica"
+        app:layout_constraintStart_toStartOf="@+id/materiaOrganica"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/boro"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Boro"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toTopOf="@+id/nitrogenio"
+        app:layout_constraintStart_toStartOf="@+id/zinco"/>
+
+    <EditText
+        android:id="@+id/ph"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="pH"
+        android:inputType="numberDecimal"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toBottomOf="@+id/nitrogenio"
+        app:layout_constraintStart_toStartOf="@+id/nitrogenio"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/ctc"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="CTC"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toTopOf="@+id/ph"
+        app:layout_constraintStart_toStartOf="@+id/boro"/>
+
+    <EditText
+        android:id="@+id/fosforo"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Fósforo"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toBottomOf="@+id/ph"
+        app:layout_constraintStart_toStartOf="@+id/ph"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/aluminio"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Alumínio"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toTopOf="@+id/fosforo"
+        app:layout_constraintStart_toStartOf="@+id/ctc"/>
+
+    <EditText
+        android:id="@+id/potassio"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Potássio"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toBottomOf="@+id/fosforo"
+        app:layout_constraintStart_toStartOf="@+id/fosforo"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/vanadio"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Vanádio"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toTopOf="@+id/potassio"
+        app:layout_constraintStart_toStartOf="@+id/aluminio"/>
+
+    <EditText
+        android:id="@+id/calcio"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Cálcio"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toBottomOf="@+id/potassio"
+        app:layout_constraintStart_toStartOf="@+id/potassio"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/areia"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Areia"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toTopOf="@+id/calcio"
+        app:layout_constraintStart_toStartOf="@+id/vanadio"/>
+
+    <EditText
+        android:id="@+id/magnesio"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Magnésio"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toBottomOf="@+id/calcio"
+        app:layout_constraintStart_toStartOf="@+id/calcio"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/silte"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Silte"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toTopOf="@+id/magnesio"
+        app:layout_constraintStart_toStartOf="@+id/areia"/>
+
+    <EditText
+        android:id="@+id/enxofre"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:background="@drawable/style_campos_analise"
+        android:ems="10"
+        android:hint="Enxofre"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColorHint="#000000"
+        app:layout_constraintTop_toBottomOf="@+id/magnesio"
+        app:layout_constraintStart_toStartOf="@+id/magnesio"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/buttonAvancar"
+        android:layout_width="185dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/button_green"
+        android:text="Avançar"
+        android:textSize="18dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.929"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/enxofre"
+        app:layout_constraintVertical_bias="0.864" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
